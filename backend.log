@@ -1,0 +1,32 @@
+INFO:     Started server process [40215]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:56716 - "POST /login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56716 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56716 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51188 - "POST /login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51188 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51188 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38098 - "OPTIONS /login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38108 - "POST /login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38108 - "OPTIONS /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38098 - "OPTIONS /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38118 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38118 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58672 - "OPTIONS /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58680 - "OPTIONS /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58690 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58690 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58690 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58690 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47132 - "OPTIONS /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47144 - "OPTIONS /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47146 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47146 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47146 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47146 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50598 - "OPTIONS /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50602 - "OPTIONS /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50618 - "GET /history HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:50602 - "GET /history HTTP/1.1" 401 Unauthorized
