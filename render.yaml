@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: mal-url-detector-api
+    runtime: python
+    runtimeVersion: '3.11'
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: MONGODB_URI
+        scope: run
+      - key: DATABASE_NAME
+        value: mal_url_detector
+      - key: JWT_SECRET
+        scope: run
+      - key: TOKEN_EXPIRE_MINUTES
+        value: '60'
+      - key: MODEL_DIR
+        value: backend/model
+      - key: PYTHON_VERSION
+        value: '3.11'
